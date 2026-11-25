@@ -1,0 +1,42 @@
+
+Run 1
+CPU check: 0/16384 mismatches, max absolute error 0.015625
+=== Square Matrix Multiply via ANE 1x1 Convolution ===
+
+Config       WS (MiB)  median ms   TFLOPS
+---------------------------------------------
+2048ch x2048sp    24.0     2.194 ms    7.83
+2176ch x2176sp    27.1     4.847 ms    4.25
+2240ch x2240sp    28.7     5.379 ms    4.18
+2304ch x2304sp    30.4     5.671 ms    4.31
+2560ch x2560sp    37.5     7.742 ms    4.33
+3072ch x3072sp    54.0    13.306 ms    4.36
+4096ch x4096sp    96.0    30.652 ms    4.48
+
+Run 2
+CPU check: 0/16384 mismatches, max absolute error 0.015625
+=== Square Matrix Multiply via ANE 1x1 Convolution ===
+
+Config       WS (MiB)  median ms   TFLOPS
+---------------------------------------------
+2048ch x2048sp    24.0     2.194 ms    7.83
+2176ch x2176sp    27.1     4.790 ms    4.30
+2240ch x2240sp    28.7     5.338 ms    4.21
+2304ch x2304sp    30.4     5.618 ms    4.35
+2560ch x2560sp    37.5     7.727 ms    4.34
+3072ch x3072sp    54.0    13.186 ms    4.40
+4096ch x4096sp    96.0    30.489 ms    4.51
+
+Run 3
+CPU check: 0/16384 mismatches, max absolute error 0.015625
+=== Square Matrix Multiply via ANE 1x1 Convolution ===
+
+Config       WS (MiB)  median ms   TFLOPS
+---------------------------------------------
+2048ch x2048sp    24.0     2.116 ms    8.12
+2176ch x2176sp    27.1     4.805 ms    4.29
+2240ch x2240sp    28.7     5.323 ms    4.22
+2304ch x2304sp    30.4     5.622 ms    4.35
+2560ch x2560sp    37.5     7.653 ms    4.38
+3072ch x3072sp    54.0    13.134 ms    4.41
+4096ch x4096sp    96.0    30.464 ms    4.51
