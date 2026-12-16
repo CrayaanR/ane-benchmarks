@@ -12,6 +12,10 @@ This COMP 554 project measures how throughput on the Apple M5 Neural Engine chan
 
 The square test reports median latency and computes throughput from the operation count and that latency. Its working-set estimate counts three FP16 matrices (`6 × N²` bytes). The archived logs under `results/preliminary/` predate the balanced-order check. The smoke-test log comes from the upstream code, before the weight-header correction in the square test.
 
+## Final report data
+
+The [November 28 M5 run log](results/final/m5-final-20261128-222219.txt) contains the smoke test, three full sweeps, and six execution-order checks used in the final report.
+
 ## Run locally
 
 Use Terminal on an Apple silicon Mac with Xcode Command Line Tools. The benchmark uses private ANE APIs, so compatibility depends on the chip and macOS version. The build needs no third-party libraries.

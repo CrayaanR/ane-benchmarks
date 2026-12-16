@@ -1,0 +1,114 @@
+ProductName:		macOS
+ProductVersion:		26.6
+BuildVersion:		25G72
+2026-11-28 22:22:19.149 system_profiler[89623:70449638] hw.cpufamily: 0x1d5a87e8
+      Chip: Apple M5
+25f9297
+
+=== Smoke test ===
+=== In-Memory ANE Benchmark ===
+
+Config         W (MB)    ms/eval   TFLOPS
+---------------------------------------------
+ 256ch x64sp     0.1     0.099 ms    0.08
+ 512ch x64sp     0.5     0.084 ms    0.40
+1024ch x64sp     2.0     0.114 ms    1.18
+2048ch x64sp     8.0     0.234 ms    2.30
+3072ch x64sp    18.0     0.395 ms    3.06
+4096ch x64sp    32.0     1.122 ms    1.91
+
+=== Full sweep 1 ===
+CPU check: 0/16384 mismatches, max absolute error 0.015625
+=== Square Matrix Multiply via ANE 1x1 Convolution ===
+
+Config       WS (MiB)  median ms   TFLOPS
+---------------------------------------------
+2048ch x2048sp    24.0     2.188 ms    7.85
+2176ch x2176sp    27.1     4.788 ms    4.30
+2240ch x2240sp    28.7     5.296 ms    4.24
+2304ch x2304sp    30.4     5.583 ms    4.38
+2560ch x2560sp    37.5     7.633 ms    4.40
+3072ch x3072sp    54.0    13.102 ms    4.43
+4096ch x4096sp    96.0    30.234 ms    4.55
+
+=== Full sweep 2 ===
+CPU check: 0/16384 mismatches, max absolute error 0.015625
+=== Square Matrix Multiply via ANE 1x1 Convolution ===
+
+Config       WS (MiB)  median ms   TFLOPS
+---------------------------------------------
+2048ch x2048sp    24.0     2.203 ms    7.80
+2176ch x2176sp    27.1     4.745 ms    4.34
+2240ch x2240sp    28.7     5.290 ms    4.25
+2304ch x2304sp    30.4     5.591 ms    4.37
+2560ch x2560sp    37.5     7.590 ms    4.42
+3072ch x3072sp    54.0    13.026 ms    4.45
+4096ch x4096sp    96.0    30.236 ms    4.55
+
+=== Full sweep 3 ===
+CPU check: 0/16384 mismatches, max absolute error 0.015625
+=== Square Matrix Multiply via ANE 1x1 Convolution ===
+
+Config       WS (MiB)  median ms   TFLOPS
+---------------------------------------------
+2048ch x2048sp    24.0     2.233 ms    7.69
+2176ch x2176sp    27.1     4.857 ms    4.24
+2240ch x2240sp    28.7     5.315 ms    4.23
+2304ch x2304sp    30.4     5.592 ms    4.37
+2560ch x2560sp    37.5     7.598 ms    4.42
+3072ch x3072sp    54.0    13.115 ms    4.42
+4096ch x4096sp    96.0    30.248 ms    4.54
+
+=== Pair 1, ascending ===
+CPU check: 0/16384 mismatches, max absolute error 0.015625
+=== Square Matrix Multiply via ANE 1x1 Convolution ===
+
+Config       WS (MiB)  median ms   TFLOPS
+---------------------------------------------
+2048ch x2048sp    24.0     2.190 ms    7.84
+2176ch x2176sp    27.1     4.760 ms    4.33
+
+=== Pair 1, descending ===
+CPU check: 0/16384 mismatches, max absolute error 0.015625
+=== Square Matrix Multiply via ANE 1x1 Convolution ===
+
+Config       WS (MiB)  median ms   TFLOPS
+---------------------------------------------
+2176ch x2176sp    27.1     4.755 ms    4.33
+2048ch x2048sp    24.0     2.186 ms    7.86
+
+=== Pair 2, ascending ===
+CPU check: 0/16384 mismatches, max absolute error 0.015625
+=== Square Matrix Multiply via ANE 1x1 Convolution ===
+
+Config       WS (MiB)  median ms   TFLOPS
+---------------------------------------------
+2048ch x2048sp    24.0     2.201 ms    7.80
+2176ch x2176sp    27.1     4.761 ms    4.33
+
+=== Pair 2, descending ===
+CPU check: 0/16384 mismatches, max absolute error 0.015625
+=== Square Matrix Multiply via ANE 1x1 Convolution ===
+
+Config       WS (MiB)  median ms   TFLOPS
+---------------------------------------------
+2176ch x2176sp    27.1     4.759 ms    4.33
+2048ch x2048sp    24.0     2.200 ms    7.81
+
+=== Pair 3, ascending ===
+CPU check: 0/16384 mismatches, max absolute error 0.015625
+=== Square Matrix Multiply via ANE 1x1 Convolution ===
+
+Config       WS (MiB)  median ms   TFLOPS
+---------------------------------------------
+2048ch x2048sp    24.0     2.201 ms    7.80
+2176ch x2176sp    27.1     4.756 ms    4.33
+
+=== Pair 3, descending ===
+CPU check: 0/16384 mismatches, max absolute error 0.015625
+=== Square Matrix Multiply via ANE 1x1 Convolution ===
+
+Config       WS (MiB)  median ms   TFLOPS
+---------------------------------------------
+2176ch x2176sp    27.1     4.761 ms    4.33
+2048ch x2048sp    24.0     2.186 ms    7.86
